@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Muhammad Hammad | Full Stack Developer</title>
+<meta name="description" content="Professional Portfolio Website">
+<meta name="keywords" content="Portfolio, Developer, Web Developer">
+<meta name="author" content="Muhammad Hammad">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+<div class="spinner"></div>
+</div>
+
+<!-- Scroll Progress -->
+<div id="progressBar"></div>
+
+<!-- Navbar -->
+<header>
+<nav class="navbar">
+<div class="logo">Portfolio</div>
+
+<ul class="nav-links">
+<li><a href="#hero">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#resume">Resume</a></li>
+<li><a href="#music">Music</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<div class="controls">
+<button id="themeToggle">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+<div class="hamburger">
+<span></span>
+<span></span>
+<span></span>
+</div>
+</div>
+
+</nav>
+</header>
+
+<!-- Hero -->
+<section id="hero">
+<div class="hero-content">
+<img src="profile.jpg" alt="Profile">
+
+
+<h1>Muhammad Hammad</h1>
+
+<h2><span id="typing"></span></h2>
+
+<p>
+Creative Full Stack Developer passionate about building
+modern digital experiences.
+</p>
+
+<div class="hero-buttons">
+<a href="#projects" class="btn">View Projects</a>
+<a href="resume.pdf" class="btn" download="Muhammad-Hammad-Resume.jpg">Download Resume</a>
+<a href="#contact" class="btn">Contact Me</a>
+</div>
+</div>
+</section>
+
+<!-- About -->
+<section id="about" class="fade">
+<h2>About Me</h2>
+
+<p>
+I am a Full Stack Developer with strong experience in
+modern web technologies and scalable application design.
+</p>
+
+<div class="about-grid">
+<div class="glass-card">
+<h3>Career Goal</h3>
+<p>Build innovative digital solutions.</p>
+</div>
+
+<div class="glass-card">
+<h3>Education</h3>
+<p>Bachelor in Computer Science</p>
+</div>
+
+<div class="glass-card">
+<h3>Strengths</h3>
+<p>Problem Solving, Leadership, Creativity</p>
+</div>
+</div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill-card">
+<h3>HTML5</h3>
+<div class="progress"><span style="width:95%"></span></div>
+</div>
+
+<div class="skill-card">
+<h3>CSS3</h3>
+<div class="progress"><span style="width:90%"></span></div>
+</div>
+
+<div class="skill-card">
+<h3>JavaScript</h3>
+<div class="progress"><span style="width:88%"></span></div>
+</div>
+
+<div class="skill-card">
+<h3>React</h3>
+<div class="progress"><span style="width:85%"></span></div>
+</div>
+
+<div class="skill-card">
+<h3>Node.js</h3>
+<div class="progress"><span style="width:80%"></span></div>
+</div>
+
+<div class="skill-card">
+<h3>Express.js</h3>
+<div class="progress"><span style="width:80%"></span></div>
+</div>
+
+<div class="skill-card">
+<h3>MongoDB</h3>
+<div class="progress"><span style="width:78%"></span></div>
+</div>
+
+<div class="skill-card">
+<h3>MySQL</h3>
+<div class="progress"><span style="width:75%"></span></div>
+</div>
+
+<div class="skill-card">
+<h3>Git & GitHub</h3>
+<div class="progress"><span style="width:90%"></span></div>
+</div>
+
+</div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="filters">
+<button data-filter="all">All</button>
+<button data-filter="frontend">Frontend</button>
+<button data-filter="javascript">JavaScript</button>
+<button data-filter="react">React</button>
+<button data-filter="fullstack">Full Stack</button>
+</div>
+
+<div class="projects-grid">
+
+<div class="project-card frontend">
+<img src="https://github.com/Hamadkhan008/my-first-portfolio-react-app">
+<h3>Landing Page</h3>
+<p>Responsive modern website.</p>
+<div class="tech">HTML CSS</div>
+<a href="#" class="btn">Live Demo</a>
+<a href="#" class="btn">GitHub</a>
+</div>
+
+<div class="project-card javascript">
+<img src="https://picsum.photos/400/250?2">
+<h3>Task Manager</h3>
+<p>JavaScript productivity app.</p>
+<div class="tech">JS</div>
+<a href="#" class="btn">Live Demo</a>
+<a href="#" class="btn">GitHub</a>
+</div>
+
+<div class="project-card react">
+<img src="https://picsum.photos/400/250?3">
+<h3>E-Commerce UI</h3>
+<p>React shopping platform.</p>
+<div class="tech">React</div>
+<a href="#" class="btn">Live Demo</a>
+<a href="#" class="btn">GitHub</a>
+</div>
+
+<div class="project-card fullstack">
+<img src="https://picsum.photos/400/250?4">
+<h3>CRM System</h3>
+<p>Node MongoDB CRM.</p>
+<div class="tech">Node MongoDB</div>
+<a href="#" class="btn">Live Demo</a>
+<a href="#" class="btn">GitHub</a>
+</div>
+
+<div class="project-card frontend">
+<img src="https://picsum.photos/400/250?5">
+<h3>Portfolio</h3>
+<p>Developer Portfolio.</p>
+<div class="tech">HTML CSS JS</div>
+<a href="#" class="btn">Live Demo</a>
+<a href="#" class="btn">GitHub</a>
+</div>
+
+<div class="project-card fullstack">
+<img src="https://picsum.photos/400/250?6">
+<h3>Booking App</h3>
+<p>Full Stack Reservation System.</p>
+<div class="tech">MERN</div>
+<a href="#" class="btn">Live Demo</a>
+<a href="#" class="btn">GitHub</a>
+</div>
+
+</div>
+</section>
+
+<!-- Resume -->
+<section id="resume">
+
+<h2>Resume</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Senior Developer</h3>
+<p>2023 - Present</p>
+</div>
+
+<div class="timeline-item">
+<h3>Web Developer</h3>
+<p>2021 - 2023</p>
+</div>
+
+<div class="timeline-item">
+<h3>Computer Science Degree</h3>
+<p>2017 - 2021</p>
+</div>
+
+</div>
+
+<a href="resume.jpg" download class="btn">
+Download Resume
+</a>
+
+</section>
+
+<!-- Music Player -->
+<section id="music">
+
+<h2>Music Playlist</h2>
+
+<div class="music-player">
+
+<h3 id="songTitle">Track 1</h3>
+
+<audio id="audio"></audio>
+
+<div class="player-controls">
+<button id="prev">⏮</button>
+<button id="play">▶</button>
+<button id="next">⏭</button>
+</div>
+
+<input type="range" id="progress" value="0">
+<input type="range" id="volume" min="0" max="1" step="0.1">
+
+<label>
+<input type="checkbox" id="loop">
+Loop Playlist
+</label>
+
+<ul id="playlist"></ul>
+
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<form id="contactForm">
+
+<input type="text" id="name" placeholder="Name">
+<input type="email" id="email" placeholder="Email">
+<input type="text" id="subject" placeholder="Subject">
+
+<textarea id="message" placeholder="Message"></textarea>
+
+<button type="submit" class="btn">
+Send Message
+</button>
+
+</form>
+
+<div class="contact-info">
+<p>hammad9080000@gmail.com</p>
+<p>Phone: +123456789</p>
+<p>Location: pakistan</p>
+</div>
+
+<div class="socials">
+<i class="fab fa-linkedin"></i>
+<i class="fab fa-github"></i>
+<i class="fab fa-x-twitter"></i>
+<i class="fab fa-instagram"></i>
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2025 Muhammad Hammad</p>
+
+<div class="footer-links">
+<a href="#hero">Home</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+
+<button id="topBtn">↑</button>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
